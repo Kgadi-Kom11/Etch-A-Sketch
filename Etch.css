@@ -1,0 +1,40 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#container {
+    max-width: 480px;
+    max-height: 500px;
+    border: 2px solid black;
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: start;
+    justify-content: flex-start;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.hover {
+    width: 16px/*calc(100% / 16)*/;
+    height: 16px/*calc(100% / 16)*/;
+    /*flex-grow: 1;*/
+    min-height: 0;
+    background-color: blue;
+    margin: 0;
+    padding: 0;
+}
+
+.btn{
+    width: 300px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.btn button {
+    padding: 10px;
+    font-weight: bold;
+}
