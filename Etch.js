@@ -33,7 +33,7 @@ size.addEventListener("click", () => {
         createSquares(newWidth, newHeight)
 
     }else {
-        console.log("Please enter a number between 0 and 100")
+        alert("Please enter a number between 0 and 100")
     }
 })
 
